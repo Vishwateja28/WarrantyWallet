@@ -48,6 +48,23 @@
 @media(max-width:1100px){.sidebar{width:215px}.content{padding:25px 22px}.topbar{padding:0 22px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-main{grid-template-columns:1fr}.right-stack{grid-template-columns:repeat(2,minmax(0,1fr))}.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.auth-page{grid-template-columns:1fr}.auth-showcase{display:none}}
 @media(max-width:700px){.app{display:block}.sidebar{width:100%;height:auto;padding:12px 14px;display:block}.brand{padding:0 5px 12px}.nav-label,.sidebar-bottom{display:none}.nav{display:flex;overflow:auto;gap:5px;padding-bottom:2px}.nav button{white-space:nowrap;padding:9px 11px;font-size:11px}.nav .ico{font-size:14px}.topbar{height:58px;padding:0 15px}.search-wrap input{width:min(45vw,220px)}.content{padding:22px 14px 30px}.page-heading{display:block}.page-heading .btn{margin-top:16px}.page-heading h1{font-size:24px}.stats{gap:10px}.stat{padding:14px}.stat-value{font-size:25px}.stat-top{font-size:10px}.stat-icon{width:30px;height:30px}.right-stack{grid-template-columns:1fr}.cards-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel-head{padding:17px}.search-wrap input{font-size:11px}.crumb{font-size:10px}.top-actions{gap:6px}.icon-btn{width:34px;height:34px}.bottom-note{align-items:flex-start}.section-toolbar{margin-top:15px}.page-heading .section-toolbar .btn{margin-top:0}.section-toolbar .search-wrap{flex:1}.section-toolbar .search-wrap input{width:100%}}
+/* Viewport-fit sidebar & dashboard overrides */
+.app { height: 100vh; overflow: hidden; }
+.sidebar { height: 100vh; padding: 20px 16px; }
+.brand { padding: 0 9px 18px; }
+.help-card { padding: 12px; margin: 12px 2px 10px; }
+.help-card p { margin: 6px 0 10px; line-height: 1.45; }
+.profile { padding: 11px 6px 0; }
+.main { height: 100vh; overflow-y: auto; }
+.topbar { height: 62px; padding: 0 30px; position: sticky; top: 0; z-index: 5; }
+.content { padding: 20px 30px 24px; }
+.page-heading { margin-bottom: 16px; }
+.page-heading h1 { font-size: 24px; margin: 0 0 4px; }
+.stats { gap: 14px; margin-bottom: 16px; }
+.stat { padding: 14px 16px; }
+@media (max-width: 700px) {
+  .app, .sidebar, .main { height: auto; overflow: visible; }
+}
 </style>
 </head>
 <body>
